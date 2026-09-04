@@ -1,51 +1,34 @@
-﻿# TRACQ
+# TRACQ
 
-TRACQ compresses multivariate time-series into compact PNGs by storing per-step percentage changes. It supports 8-bit and 16-bit quantization, embeds reconstruction metadata in the PNG, and can reconstruct the original series with small error. A CLI is provided for compression/decompression/visualization plus a small CSV vs gzip/parquet benchmark.
+Code and measured results for my paper "A Novel Approach to Multivariate
+Time Series Analysis Using Adaptive Compression and Quantization".
 
-## Install
+TRACQ (`tracq/lattice.py`) encodes multivariate time series as integer grids:
+a per-variable arcsinh or linear transform, an error-bounded quantization
+lattice, drift-free integer differencing with escape coding, per-row
+predictor selection, and Zstandard coding. Reconstruction is exact integer
+accumulation, so the pointwise bound holds at any horizon. `tracq/` also
+holds the naive percentage-differencing ablation and its CLI.
 
-Use any Python 3.9+ environment.
+## Use
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## CLI usage
-
-All commands use the Typer CLI; run via `python -m tracq ...`.
-
-- Compress CSV → TRACQ PNG:
-  ```bash
-  python -m tracq compress data.csv --bits 8 --clamp 500 --force
-  ```
-  Options: `--auto-tune` (search bits), `--max-rmse` target when auto-tuning, `--rgb` experimental 3-channel packing.
-
-- Decompress PNG → CSV:
-  ```bash
-  python -m tracq decompress data.tracq.png --original data.csv
-  ```
-  Options: `--assume-baseline-zero` or `--manual-baseline "1.0,1.0"` if metadata was stripped; `--force` to overwrite.
-
-- Visualize percent-change heatmap:
-  ```bash
-  python -m tracq view data.tracq.png --colormap viridis --force
-  ```
-
-- Quick size benchmark (CSV vs gzip/parquet):
-  ```bash
-  python -m tracq.benchmark data.csv --json
-  ```
-
-## Python API (lightweight)
-
 ```python
-import numpy as np
-from tracq import TimeSeriesGrid
-
-data = np.random.rand(3, 100) * 100
-q8, meta = TimeSeriesGrid(data).quantize_8bit()
-recon, _ = TimeSeriesGrid.reconstruct_from_quantized(q8, meta)
+from tracq import lattice
+blob, grid, header = lattice.encode(data, eps=1e-3, mode="abs", predictors="bank")
+recon, header = lattice.decode(blob)   # |recon - data| <= eps * range_i
 ```
+
+## Results
+
+`scripts/` regenerates everything in the paper: dataset preparation
+(`prepare_uci_processed.py`), the benchmark and anomaly experiments (each
+script is named after its experiment), and `render_paper_figs.py`, which
+rebuilds every figure from the versioned measurements in `paper_results/`.
+Error and size numbers are deterministic; throughput is hardware-dependent.
 
 ## Tests
 
@@ -53,10 +36,5 @@ recon, _ = TimeSeriesGrid.reconstruct_from_quantized(q8, meta)
 python -m pytest
 ```
 
-## Notes
-
-- CSV reader prefers pandas for headers; without pandas it assumes rows=time, columns=variables.
-- Parquet writing in the benchmark requires `pyarrow` (included in requirements).
-- Matplotlib is optional for nicer heatmaps; fallback colors are used if unavailable.
-- Compression ratio and reconstruction error metrics should reproduce closely across machines; throughput and wall-clock timing are hardware-dependent.
-- Manuscript sources and precomputed paper artifacts are intentionally not included in the public repository during review.
+Run with `PYTHONNOUSERSITE=1` if a user-site NumPy conflicts with the
+environment's; SZ3 runs through `hdf5plugin` on Linux (WSL works).
