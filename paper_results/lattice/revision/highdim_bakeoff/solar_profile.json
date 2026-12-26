@@ -1,0 +1,67 @@
+{
+ "dataset": "solar",
+ "shape": [
+  137,
+  10000
+ ],
+ "zstd3": {
+  "total_s_profiled": 0.7230965,
+  "seconds": {
+   "seasonal_lag_detection": 0.4180438,
+   "predictor_scoring": 0.1044685,
+   "corrcoef": 0.039165200000000004,
+   "ordering_argmax": 0.0009333000000000001,
+   "zstd": 0.012542200000000002,
+   "correlation_ordering": 0.0400985
+  },
+  "shares": {
+   "seasonal_lag_detection": 0.5781300282880639,
+   "predictor_scoring": 0.14447380121463732,
+   "corrcoef": 0.05416317185880446,
+   "ordering_argmax": 0.001290699097561667,
+   "zstd": 0.01734512613461689,
+   "correlation_ordering": 0.05545387095636613,
+   "selection_lag_plus_ordering": 0.63358389924443
+  },
+  "all_totals": [
+   0.8053548,
+   0.7230965,
+   0.8264629
+  ]
+ },
+ "zstd19": {
+  "total_s_profiled": 1.8986396,
+  "seconds": {
+   "seasonal_lag_detection": 0.44463220000000003,
+   "predictor_scoring": 0.1143189,
+   "corrcoef": 0.038871,
+   "ordering_argmax": 0.0009184,
+   "zstd": 1.1419321,
+   "correlation_ordering": 0.0397894
+  },
+  "shares": {
+   "seasonal_lag_detection": 0.23418462355888922,
+   "predictor_scoring": 0.06021095314771692,
+   "corrcoef": 0.02047307977775245,
+   "ordering_argmax": 0.00048371476082137964,
+   "zstd": 0.6014475311691592,
+   "correlation_ordering": 0.02095679453857383,
+   "selection_lag_plus_ordering": 0.25514141809746305
+  },
+  "all_totals": [
+   2.0422522,
+   1.9853841,
+   1.8986396
+  ]
+ },
+ "selection_share_zstd1": {
+  "t_bank": 0.7687899000011384,
+  "t_p1": 0.06489839999994729,
+  "share": 0.9155836984853063
+ },
+ "selection_share_zstd19": {
+  "t_bank": 1.856056600001466,
+  "t_p1": 0.9968656999990344,
+  "share": 0.46291201464532544
+ }
+}

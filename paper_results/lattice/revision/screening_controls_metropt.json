@@ -1,0 +1,571 @@
+{
+ "protocol": "metropt_chrono.py, unchanged",
+ "eps": 0.01,
+ "mode": "rel",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "results": [
+  {
+   "W": 100,
+   "n_windows": 15169,
+   "test_base_rate": 0.02909090909090909,
+   "stage_seconds": {
+    "container_decode": 0.565385552123189,
+    "full_decode": 2.392389789223671,
+    "decode_plus_accumulate": 0.8893311079591513
+   },
+   "feature_seconds": {
+    "numerical/float": 127.68999135121703,
+    "numerical/index": 128.06368808820844,
+    "grid": 5.873793017119169,
+    "gridstyle/float": 6.592072423547506,
+    "numerical/grid": 127.34220382012427,
+    "grid+anchors": 6.036970961838961,
+    "grid+physanchor": 6.020752334967256
+   },
+   "pipelines": {
+    "numerical/float": {
+     "roc": {
+      "mean": 0.9607121550535787,
+      "lo": 0.9558315291841423,
+      "hi": 0.965592780923015
+     },
+     "pr": {
+      "mean": 0.3093206411187856,
+      "lo": 0.25180091277430044,
+      "hi": 0.36684036946327075
+     },
+     "f1": {
+      "mean": 0.4500649199410113,
+      "lo": 0.35772446392980917,
+      "hi": 0.5424053759522134
+     },
+     "seconds": {
+      "decode_stage": 2.392389789223671,
+      "features": 127.68999135121703,
+      "detector_score": 0.04679633807390928
+     },
+     "windows_per_s_end_to_end": 116.56878414146993
+    },
+    "numerical/index": {
+     "roc": {
+      "mean": 0.9479472274240534,
+      "lo": 0.9452041450534643,
+      "hi": 0.9506903097946424
+     },
+     "pr": {
+      "mean": 0.2152897022082651,
+      "lo": 0.20375874990303366,
+      "hi": 0.22682065451349653
+     },
+     "f1": {
+      "mean": 0.40138678715170456,
+      "lo": 0.33008323615575413,
+      "hi": 0.472690338147655
+     },
+     "seconds": {
+      "decode_stage": 0.8893311079591513,
+      "features": 128.06368808820844,
+      "detector_score": 0.04739915579557419
+     },
+     "windows_per_s_end_to_end": 117.58876594192964
+    },
+    "grid": {
+     "roc": {
+      "mean": 0.9112644838483147,
+      "lo": 0.9055909520731041,
+      "hi": 0.9169380156235253
+     },
+     "pr": {
+      "mean": 0.13288714129888898,
+      "lo": 0.12481992053121585,
+      "hi": 0.14095436206656212
+     },
+     "f1": {
+      "mean": 0.32847369605107585,
+      "lo": 0.3113940546058265,
+      "hi": 0.3455533374963252
+     },
+     "seconds": {
+      "decode_stage": 0.565385552123189,
+      "features": 5.873793017119169,
+      "detector_score": 0.05570226162672043
+     },
+     "windows_per_s_end_to_end": 2335.531689496794
+    },
+    "gridstyle/float": {
+     "roc": {
+      "mean": 0.9108897894558885,
+      "lo": 0.9035141038687288,
+      "hi": 0.9182654750430482
+     },
+     "pr": {
+      "mean": 0.133031628902678,
+      "lo": 0.12267135626138088,
+      "hi": 0.14339190154397513
+     },
+     "f1": {
+      "mean": 0.32698086517360675,
+      "lo": 0.30245459028133764,
+      "hi": 0.35150714006587586
+     },
+     "seconds": {
+      "decode_stage": 2.392389789223671,
+      "features": 6.592072423547506,
+      "detector_score": 0.055698118172585964
+     },
+     "windows_per_s_end_to_end": 1677.9569658823082
+    },
+    "numerical/grid": {
+     "roc": {
+      "mean": 0.9421089848626718,
+      "lo": 0.9394044190070219,
+      "hi": 0.9448135507183217
+     },
+     "pr": {
+      "mean": 0.20152548695230546,
+      "lo": 0.19070874516424297,
+      "hi": 0.21234222874036796
+     },
+     "f1": {
+      "mean": 0.4436891788978272,
+      "lo": 0.428155623840095,
+      "hi": 0.45922273395555946
+     },
+     "seconds": {
+      "decode_stage": 0.565385552123189,
+      "features": 127.34220382012427,
+      "detector_score": 0.048887066543102264
+     },
+     "windows_per_s_end_to_end": 118.5481221597741
+    },
+    "grid+anchors": {
+     "roc": {
+      "mean": 0.9665905086090305,
+      "lo": 0.9629283813267582,
+      "hi": 0.9702526358913028
+     },
+     "pr": {
+      "mean": 0.3130814127606973,
+      "lo": 0.2758771926789176,
+      "hi": 0.350285632842477
+     },
+     "f1": {
+      "mean": 0.5589230120651163,
+      "lo": 0.5389378147133917,
+      "hi": 0.5789082094168408
+     },
+     "seconds": {
+      "decode_stage": 0.565385552123189,
+      "features": 6.036970961838961,
+      "detector_score": 0.04967398270964622
+     },
+     "windows_per_s_end_to_end": 2280.356352483575
+    },
+    "grid+physanchor": {
+     "roc": {
+      "mean": 0.9669010741781108,
+      "lo": 0.963736986150948,
+      "hi": 0.9700651622052735
+     },
+     "pr": {
+      "mean": 0.32234390275505975,
+      "lo": 0.2835353611283879,
+      "hi": 0.3611524443817316
+     },
+     "f1": {
+      "mean": 0.5539402298959711,
+      "lo": 0.5300935535117669,
+      "hi": 0.5777869062801754
+     },
+     "seconds": {
+      "decode_stage": 0.565385552123189,
+      "features": 6.020752334967256,
+      "detector_score": 0.049396824836730954
+     },
+     "windows_per_s_end_to_end": 2286.0252652637287
+    }
+   }
+  },
+  {
+   "W": 500,
+   "n_windows": 3033,
+   "test_base_rate": 0.030326004548900682,
+   "stage_seconds": {
+    "container_decode": 0.1138201430439949,
+    "full_decode": 0.6675942502915859,
+    "decode_plus_accumulate": 0.21083303540945053
+   },
+   "feature_seconds": {
+    "numerical/float": 26.143987687304616,
+    "numerical/index": 26.122930796816945,
+    "grid": 1.5916840806603432,
+    "gridstyle/float": 2.072596248239279,
+    "numerical/grid": 26.13155064918101,
+    "grid+anchors": 1.631716875359416,
+    "grid+physanchor": 1.6226985435932875
+   },
+   "pipelines": {
+    "numerical/float": {
+     "roc": {
+      "mean": 0.9694292415949961,
+      "lo": 0.9628062927034988,
+      "hi": 0.9760521904864934
+     },
+     "pr": {
+      "mean": 0.4184675785324482,
+      "lo": 0.31712060319840596,
+      "hi": 0.5198145538664904
+     },
+     "f1": {
+      "mean": 0.5555864382402796,
+      "lo": 0.5301512175348629,
+      "hi": 0.5810216589456964
+     },
+     "seconds": {
+      "decode_stage": 0.6675942502915859,
+      "features": 26.143987687304616,
+      "detector_score": 0.01529898475855589
+     },
+     "windows_per_s_end_to_end": 113.05824217054658
+    },
+    "numerical/index": {
+     "roc": {
+      "mean": 0.9561024237685694,
+      "lo": 0.9528777335547787,
+      "hi": 0.95932711398236
+     },
+     "pr": {
+      "mean": 0.2896215074647119,
+      "lo": 0.2759936963859679,
+      "hi": 0.3032493185434559
+     },
+     "f1": {
+      "mean": 0.5122698617297712,
+      "lo": 0.49099314072893424,
+      "hi": 0.5335465827306081
+     },
+     "seconds": {
+      "decode_stage": 0.21083303540945053,
+      "features": 26.122930796816945,
+      "detector_score": 0.015101082436740399
+     },
+     "windows_per_s_end_to_end": 115.10932291857993
+    },
+    "grid": {
+     "roc": {
+      "mean": 0.938209538702111,
+      "lo": 0.9363911876207943,
+      "hi": 0.9400278897834277
+     },
+     "pr": {
+      "mean": 0.1915634795898616,
+      "lo": 0.18678767089834722,
+      "hi": 0.196339288281376
+     },
+     "f1": {
+      "mean": 0.44459673846759545,
+      "lo": 0.4309571925345681,
+      "hi": 0.4582362844006228
+     },
+     "seconds": {
+      "decode_stage": 0.1138201430439949,
+      "features": 1.5916840806603432,
+      "detector_score": 0.01684381775557995
+     },
+     "windows_per_s_end_to_end": 1760.968124322382
+    },
+    "gridstyle/float": {
+     "roc": {
+      "mean": 0.9383776387802971,
+      "lo": 0.9366318273092523,
+      "hi": 0.9401234502513419
+     },
+     "pr": {
+      "mean": 0.19191120927835062,
+      "lo": 0.1874031438566278,
+      "hi": 0.19641927470007345
+     },
+     "f1": {
+      "mean": 0.4490351295000806,
+      "lo": 0.4373500124581542,
+      "hi": 0.46072024654200705
+     },
+     "seconds": {
+      "decode_stage": 0.6675942502915859,
+      "features": 2.072596248239279,
+      "detector_score": 0.0168261393904686
+     },
+     "windows_per_s_end_to_end": 1100.1021750404618
+    },
+    "numerical/grid": {
+     "roc": {
+      "mean": 0.944661845191556,
+      "lo": 0.941432303748442,
+      "hi": 0.9478913866346701
+     },
+     "pr": {
+      "mean": 0.2580659750127153,
+      "lo": 0.2385378717504832,
+      "hi": 0.27759407827494736
+     },
+     "f1": {
+      "mean": 0.45336862257092714,
+      "lo": 0.4392024280329943,
+      "hi": 0.46753481710885997
+     },
+     "seconds": {
+      "decode_stage": 0.1138201430439949,
+      "features": 26.13155064918101,
+      "detector_score": 0.015561149828135968
+     },
+     "windows_per_s_end_to_end": 115.49475878055503
+    },
+    "grid+anchors": {
+     "roc": {
+      "mean": 0.9669233776387802,
+      "lo": 0.9647949494406514,
+      "hi": 0.9690518058369091
+     },
+     "pr": {
+      "mean": 0.32152508219424103,
+      "lo": 0.29690581433559987,
+      "hi": 0.3461443500528822
+     },
+     "f1": {
+      "mean": 0.5632262063301265,
+      "lo": 0.5470832467576349,
+      "hi": 0.5793691659026182
+     },
+     "seconds": {
+      "decode_stage": 0.1138201430439949,
+      "features": 1.631716875359416,
+      "detector_score": 0.015954988822340966
+     },
+     "windows_per_s_end_to_end": 1721.835800309307
+    },
+    "grid+physanchor": {
+     "roc": {
+      "mean": 0.96880570758405,
+      "lo": 0.9638987138856917,
+      "hi": 0.9737127012824084
+     },
+     "pr": {
+      "mean": 0.3495346043549526,
+      "lo": 0.285436148417706,
+      "hi": 0.4136330602921992
+     },
+     "f1": {
+      "mean": 0.5620150990793442,
+      "lo": 0.5415609858006002,
+      "hi": 0.5824692123580882
+     },
+     "seconds": {
+      "decode_stage": 0.1138201430439949,
+      "features": 1.6226985435932875,
+      "detector_score": 0.01596122235059738
+     },
+     "windows_per_s_end_to_end": 1730.6903117375348
+    }
+   }
+  },
+  {
+   "W": 2000,
+   "n_windows": 758,
+   "test_base_rate": 0.0364741641337386,
+   "stage_seconds": {
+    "container_decode": 0.040924763306975365,
+    "full_decode": 0.3175369780510664,
+    "decode_plus_accumulate": 0.09865676239132881
+   },
+   "feature_seconds": {
+    "numerical/float": 6.976808147504926,
+    "numerical/index": 6.994078062474728,
+    "grid": 0.7646930050104856,
+    "gridstyle/float": 1.190341841429472,
+    "numerical/grid": 7.055325133726001,
+    "grid+anchors": 0.7721755485981703,
+    "grid+physanchor": 0.7701449524611235
+   },
+   "pipelines": {
+    "numerical/float": {
+     "roc": {
+      "mean": 0.9668506834910622,
+      "lo": 0.9620681713594131,
+      "hi": 0.9716331956227112
+     },
+     "pr": {
+      "mean": 0.501677360273568,
+      "lo": 0.4032924061557008,
+      "hi": 0.6000623143914352
+     },
+     "f1": {
+      "mean": 0.5146066832273728,
+      "lo": 0.46820073825335573,
+      "hi": 0.5610126282013899
+     },
+     "seconds": {
+      "decode_stage": 0.3175369780510664,
+      "features": 6.976808147504926,
+      "detector_score": 0.009176624193787574
+     },
+     "windows_per_s_end_to_end": 103.7855470240736
+    },
+    "numerical/index": {
+     "roc": {
+      "mean": 0.9655625657202943,
+      "lo": 0.9622921341115618,
+      "hi": 0.9688329973290268
+     },
+     "pr": {
+      "mean": 0.44365665850749636,
+      "lo": 0.38798563907916467,
+      "hi": 0.49932767793582805
+     },
+     "f1": {
+      "mean": 0.47819892450482,
+      "lo": 0.40411465881313696,
+      "hi": 0.5522831901965031
+     },
+     "seconds": {
+      "decode_stage": 0.09865676239132881,
+      "features": 6.994078062474728,
+      "detector_score": 0.009102125093340874
+     },
+     "windows_per_s_end_to_end": 106.73294886111596
+    },
+    "grid": {
+     "roc": {
+      "mean": 0.929521556256572,
+      "lo": 0.9283847330044221,
+      "hi": 0.9306583795087218
+     },
+     "pr": {
+      "mean": 0.21187298713323405,
+      "lo": 0.20933837622655058,
+      "hi": 0.21440759803991752
+     },
+     "f1": {
+      "mean": 0.45298788391779743,
+      "lo": 0.43475630707744534,
+      "hi": 0.4712194607581495
+     },
+     "seconds": {
+      "decode_stage": 0.040924763306975365,
+      "features": 0.7646930050104856,
+      "detector_score": 0.00944212283939123
+     },
+     "windows_per_s_end_to_end": 929.9930081507697
+    },
+    "gridstyle/float": {
+     "roc": {
+      "mean": 0.9293638275499474,
+      "lo": 0.9281976576951907,
+      "hi": 0.9305299974047041
+     },
+     "pr": {
+      "mean": 0.21161612099996038,
+      "lo": 0.20905454581041827,
+      "hi": 0.2141776961895025
+     },
+     "f1": {
+      "mean": 0.4460383799807991,
+      "lo": 0.4268215034698082,
+      "hi": 0.46525525649179
+     },
+     "seconds": {
+      "decode_stage": 0.3175369780510664,
+      "features": 1.190341841429472,
+      "detector_score": 0.009458123520016671
+     },
+     "windows_per_s_end_to_end": 499.5594442596543
+    },
+    "numerical/grid": {
+     "roc": {
+      "mean": 0.9347003154574132,
+      "lo": 0.9295784025982496,
+      "hi": 0.9398222283165767
+     },
+     "pr": {
+      "mean": 0.2853365407885716,
+      "lo": 0.23641333197097206,
+      "hi": 0.33425974960617116
+     },
+     "f1": {
+      "mean": 0.4092986865451369,
+      "lo": 0.3613134132483891,
+      "hi": 0.4572839598418847
+     },
+     "seconds": {
+      "decode_stage": 0.040924763306975365,
+      "features": 7.055325133726001,
+      "detector_score": 0.009335670433938504
+     },
+     "windows_per_s_end_to_end": 106.67664090494107
+    },
+    "grid+anchors": {
+     "roc": {
+      "mean": 0.9704258675078865,
+      "lo": 0.9685219672241913,
+      "hi": 0.9723297677915818
+     },
+     "pr": {
+      "mean": 0.39899481502336026,
+      "lo": 0.3536546357938059,
+      "hi": 0.4443349942529146
+     },
+     "f1": {
+      "mean": 0.5515738371383533,
+      "lo": 0.4331731049173577,
+      "hi": 0.6699745693593488
+     },
+     "seconds": {
+      "decode_stage": 0.040924763306975365,
+      "features": 0.7721755485981703,
+      "detector_score": 0.00940893143415451
+     },
+     "windows_per_s_end_to_end": 921.570190412208
+    },
+    "grid+physanchor": {
+     "roc": {
+      "mean": 0.9722923238696108,
+      "lo": 0.9697150785880664,
+      "hi": 0.9748695691511553
+     },
+     "pr": {
+      "mean": 0.4295719507720535,
+      "lo": 0.3781349278638102,
+      "hi": 0.4810089736802968
+     },
+     "f1": {
+      "mean": 0.621792883151517,
+      "lo": 0.5408530634570347,
+      "hi": 0.7027327028459994
+     },
+     "seconds": {
+      "decode_stage": 0.040924763306975365,
+      "features": 0.7701449524611235,
+      "detector_score": 0.00936769526451826
+     },
+     "windows_per_s_end_to_end": 923.8974110724274
+    }
+   }
+  }
+ ],
+ "platform": {
+  "node": "c305-011.ls6.tacc.utexas.edu",
+  "python": "3.9.7",
+  "numpy": "2.0.2",
+  "lscpu": "Architecture:        x86_64\nCPU op-mode(s):      32-bit, 64-bit\nByte Order:          Little Endian\nCPU(s):              128\nOn-line CPU(s) list: 0-127\nThread(s) per core:  1\nCore(s) per socket:  64\nSocket(s):           2\nNUMA node(s):        2\nVendor ID:           AuthenticAMD\nCPU family:          25\nModel:               1\nModel name:          AMD EPYC 7763 64-Core Processor\nStepping:            1\nCPU MHz:             2450.000\nCPU max MHz:         3529.0520\nCPU min MHz:         1500.0000\nBogoMIPS:            4890.70\nVirtualization:      AMD-V\nL1d cache:           32K\nL1i cache:           32K\nL2 cache:            512K\nL3 cache:            32768K\nNUMA node0 CPU(s):   0-63\nNUMA node1 CPU(s):   64-127\nFlags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 invpcid_single hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 invpcid cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local clzero irperf xsaveerptr wbnoinvd amd_ppin brs arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload vgif v_spec_ctrl umip pku ospke vaes vpclmulqdq rdpid overflow_recov succor smca\n"
+ }
+}

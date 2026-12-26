@@ -1,0 +1,12 @@
+{
+ "total_gb": 1000.0,
+ "n_windows": 78125,
+ "n_workers": 112,
+ "wall_s": 50.744679149007425,
+ "aggregate_mbs": 19706.499612768963,
+ "per_core_mbs": 365.7462592358587,
+ "ratio": 0.041903081134,
+ "worker_rss_mb_max": 109.32421875,
+ "worker_rss_mb_median": 107.1796875,
+ "hostname": "c511-042.stampede3.tacc.utexas.edu"
+}

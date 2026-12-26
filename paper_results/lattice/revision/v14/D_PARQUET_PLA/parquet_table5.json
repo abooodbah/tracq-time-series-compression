@@ -1,0 +1,264 @@
+{
+ "versions": {
+  "pyarrow": "15.0.2",
+  "pandas": "2.3.1",
+  "numpy": "1.26.4"
+ },
+ "pyarrow_zstd_default_level": 1,
+ "pyarrow_zstd_max_level": 22,
+ "writer_defaults_note": "pq.write_table defaults otherwise (use_dictionary=True, write_statistics=True, format version as pyarrow 15 default)",
+ "column_layout": "one float64 column per variable, names v0..vN-1, no index",
+ "bytes_counted": "whole Parquet file in an in-memory buffer",
+ "datasets": {
+  "uci_air_quality": {
+   "shape": [
+    13,
+    5000
+   ],
+   "nbytes": 520000,
+   "raw_input": {
+    "none": {
+     "writer_kwargs": {
+      "compression": "none"
+     },
+     "bytes": 171623,
+     "factor": 3.0298969252372934,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "snappy": {
+     "writer_kwargs": {
+      "compression": "snappy"
+     },
+     "bytes": 128283,
+     "factor": 4.053537881091025,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "zstd_default": {
+     "writer_kwargs": {
+      "compression": "zstd"
+     },
+     "bytes": 105602,
+     "factor": 4.9241491638415935,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "zstd_19": {
+     "writer_kwargs": {
+      "compression": "zstd",
+      "compression_level": 19
+     },
+     "bytes": 102472,
+     "factor": 5.074556952143024,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "pandas_default_reconciliation": {
+     "call": "pd.DataFrame(x.T).to_parquet(BytesIO, index=False)",
+     "bytes": 131788,
+     "factor": 3.9457310225513704,
+     "bit_exact_round_trip": true
+    }
+   },
+   "stored_realworld_parquet_bytes": 131788,
+   "stored_source": "paper_results/realworld/uci_air_quality_results.json results.parquet.bytes"
+  },
+  "uci_appliances_energy": {
+   "shape": [
+    28,
+    5000
+   ],
+   "nbytes": 1120000,
+   "raw_input": {
+    "none": {
+     "writer_kwargs": {
+      "compression": "none"
+     },
+     "bytes": 468379,
+     "factor": 2.3912259089327232,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "snappy": {
+     "writer_kwargs": {
+      "compression": "snappy"
+     },
+     "bytes": 372663,
+     "factor": 3.005396296385743,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "zstd_default": {
+     "writer_kwargs": {
+      "compression": "zstd"
+     },
+     "bytes": 322804,
+     "factor": 3.4695976505867336,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "zstd_19": {
+     "writer_kwargs": {
+      "compression": "zstd",
+      "compression_level": 19
+     },
+     "bytes": 294983,
+     "factor": 3.7968289698050395,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "pandas_default_reconciliation": {
+     "call": "pd.DataFrame(x.T).to_parquet(BytesIO, index=False)",
+     "bytes": 379798,
+     "factor": 2.9489360133544675,
+     "bit_exact_round_trip": true
+    }
+   },
+   "stored_realworld_parquet_bytes": 379798,
+   "stored_source": "paper_results/realworld/uci_appliances_energy_results.json results.parquet.bytes"
+  },
+  "uci_metro_traffic": {
+   "shape": [
+    5,
+    5000
+   ],
+   "nbytes": 200000,
+   "raw_input": {
+    "none": {
+     "writer_kwargs": {
+      "compression": "none"
+     },
+     "bytes": 61487,
+     "factor": 3.2527200871728983,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "snappy": {
+     "writer_kwargs": {
+      "compression": "snappy"
+     },
+     "bytes": 40533,
+     "factor": 4.934251104038685,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "zstd_default": {
+     "writer_kwargs": {
+      "compression": "zstd"
+     },
+     "bytes": 29984,
+     "factor": 6.670224119530416,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "zstd_19": {
+     "writer_kwargs": {
+      "compression": "zstd",
+      "compression_level": 19
+     },
+     "bytes": 29123,
+     "factor": 6.867424372489098,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "pandas_default_reconciliation": {
+     "call": "pd.DataFrame(x.T).to_parquet(BytesIO, index=False)",
+     "bytes": 42120,
+     "factor": 4.748338081671415,
+     "bit_exact_round_trip": true
+    }
+   },
+   "stored_realworld_parquet_bytes": 42120,
+   "stored_source": "paper_results/realworld/uci_metro_traffic_results.json results.parquet.bytes",
+   "offset_input": {
+    "none": {
+     "writer_kwargs": {
+      "compression": "none"
+     },
+     "bytes": 61487,
+     "factor": 3.2527200871728983,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "snappy": {
+     "writer_kwargs": {
+      "compression": "snappy"
+     },
+     "bytes": 40533,
+     "factor": 4.934251104038685,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "zstd_default": {
+     "writer_kwargs": {
+      "compression": "zstd"
+     },
+     "bytes": 29984,
+     "factor": 6.670224119530416,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "zstd_19": {
+     "writer_kwargs": {
+      "compression": "zstd",
+      "compression_level": 19
+     },
+     "bytes": 29133,
+     "factor": 6.865067106030962,
+     "bit_exact_round_trip": true,
+     "rmse": 0.0,
+     "corr": 1.0,
+     "max_abs_err": 0.0
+    },
+    "pandas_default_reconciliation": {
+     "call": "pd.DataFrame(x.T).to_parquet(BytesIO, index=False)",
+     "bytes": 42120,
+     "factor": 4.748338081671415,
+     "bit_exact_round_trip": true
+    },
+    "offsets": [
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "all_zero_channels_raw_0based": [
+    1,
+    2
+   ]
+  }
+ }
+}

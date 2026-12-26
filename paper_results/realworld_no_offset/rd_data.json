@@ -1,0 +1,365 @@
+{
+  "uci_air_quality": [
+    {
+      "method": "gzip",
+      "category": "Lossless",
+      "ratio": 0.2162346153846154,
+      "rmse": 0.0,
+      "bytes": 112442
+    },
+    {
+      "method": "parquet",
+      "category": "Lossless",
+      "ratio": 0.25343846153846156,
+      "rmse": 0.0,
+      "bytes": 131788
+    },
+    {
+      "method": "delta_zstd",
+      "category": "Lossless",
+      "ratio": 0.24122115384615384,
+      "rmse": 3.299775843486543e-14,
+      "bytes": 125435
+    },
+    {
+      "method": "tracq_orig_8bit",
+      "category": "TRACQ",
+      "ratio": 0.06313461538461539,
+      "rmse": 6.118825107160861e+34,
+      "bytes": 32830
+    },
+    {
+      "method": "tracq_orig_16bit",
+      "category": "TRACQ",
+      "ratio": 0.18802115384615384,
+      "rmse": 502.8844453520708,
+      "bytes": 97771
+    },
+    {
+      "method": "tracq_enh_8bit",
+      "category": "TRACQ",
+      "ratio": 0.10924423076923077,
+      "rmse": 542.2835488090169,
+      "bytes": 56807
+    },
+    {
+      "method": "tracq_enh_16bit",
+      "category": "TRACQ",
+      "ratio": 0.21888461538461537,
+      "rmse": 534.4237750323234,
+      "bytes": 113820
+    },
+    {
+      "method": "tracq_enh_8bit_anchors",
+      "category": "TRACQ",
+      "ratio": 0.11386346153846154,
+      "rmse": 108.26350725621252,
+      "bytes": 59209
+    },
+    {
+      "method": "tracq_enh_16bit_anchors",
+      "category": "TRACQ",
+      "ratio": 0.22151730769230768,
+      "rmse": 108.00288821762092,
+      "bytes": 115189
+    },
+    {
+      "method": "paa",
+      "category": "Symbolic",
+      "ratio": 0.0128,
+      "rmse": 192.9672772710643,
+      "bytes": 6656
+    },
+    {
+      "method": "pla",
+      "category": "Symbolic",
+      "ratio": 0.0256,
+      "rmse": 647.8349111670159,
+      "bytes": 13312
+    },
+    {
+      "method": "sax",
+      "category": "Symbolic",
+      "ratio": 0.0064,
+      "rmse": 714.5229100883932,
+      "bytes": 3328
+    },
+    {
+      "method": "gorilla_like",
+      "category": "Delta",
+      "ratio": 0.10999615384615384,
+      "rmse": 813.1191854508414,
+      "bytes": 57198
+    },
+    {
+      "method": "zfp_tol_0.1",
+      "category": "HPC",
+      "ratio": 0.273,
+      "rmse": 0.004165601067059514,
+      "bytes": 141960
+    },
+    {
+      "method": "zfp_tol_0.01",
+      "category": "HPC",
+      "ratio": 0.32455384615384614,
+      "rmse": 0.0005059367437916353,
+      "bytes": 168768
+    },
+    {
+      "method": "zfp_tol_0.001",
+      "category": "HPC",
+      "ratio": 0.37624615384615384,
+      "rmse": 6.35230570450374e-05,
+      "bytes": 195648
+    },
+    {
+      "method": "zfp_tol_0.0001",
+      "category": "HPC",
+      "ratio": 0.4452,
+      "rmse": 3.969407195181264e-06,
+      "bytes": 231504
+    }
+  ],
+  "uci_appliances_energy": [
+    {
+      "method": "gzip",
+      "category": "Lossless",
+      "ratio": 0.22448839285714287,
+      "rmse": 0.0,
+      "bytes": 251427
+    },
+    {
+      "method": "parquet",
+      "category": "Lossless",
+      "ratio": 0.33910535714285717,
+      "rmse": 0.0,
+      "bytes": 379798
+    },
+    {
+      "method": "delta_zstd",
+      "category": "Lossless",
+      "ratio": 0.20254285714285714,
+      "rmse": 2.6577212697197488e-15,
+      "bytes": 226848
+    },
+    {
+      "method": "tracq_orig_8bit",
+      "category": "TRACQ",
+      "ratio": 0.02561339285714286,
+      "rmse": 5.266174710558847e+30,
+      "bytes": 28687
+    },
+    {
+      "method": "tracq_orig_16bit",
+      "category": "TRACQ",
+      "ratio": 0.09771964285714285,
+      "rmse": 25.136314031892017,
+      "bytes": 109446
+    },
+    {
+      "method": "tracq_enh_8bit",
+      "category": "TRACQ",
+      "ratio": 0.07728035714285714,
+      "rmse": 21.99225193502274,
+      "bytes": 86554
+    },
+    {
+      "method": "tracq_enh_16bit",
+      "category": "TRACQ",
+      "ratio": 0.15718392857142857,
+      "rmse": 24.14766203336914,
+      "bytes": 176046
+    },
+    {
+      "method": "tracq_enh_8bit_anchors",
+      "category": "TRACQ",
+      "ratio": 0.08196071428571429,
+      "rmse": 7.353266529181857,
+      "bytes": 91796
+    },
+    {
+      "method": "tracq_enh_16bit_anchors",
+      "category": "TRACQ",
+      "ratio": 0.16237053571428572,
+      "rmse": 7.246490826311581,
+      "bytes": 181855
+    },
+    {
+      "method": "paa",
+      "category": "Symbolic",
+      "ratio": 0.0128,
+      "rmse": 20.86242891683173,
+      "bytes": 14336
+    },
+    {
+      "method": "pla",
+      "category": "Symbolic",
+      "ratio": 0.0256,
+      "rmse": 132.07107100620303,
+      "bytes": 28672
+    },
+    {
+      "method": "sax",
+      "category": "Symbolic",
+      "ratio": 0.0064,
+      "rmse": 150.2548095363854,
+      "bytes": 7168
+    },
+    {
+      "method": "gorilla_like",
+      "category": "Delta",
+      "ratio": 0.024251785714285715,
+      "rmse": 144.38820902479162,
+      "bytes": 27162
+    },
+    {
+      "method": "zfp_tol_0.1",
+      "category": "HPC",
+      "ratio": 0.19880714285714285,
+      "rmse": 0.005214434172266637,
+      "bytes": 222664
+    },
+    {
+      "method": "zfp_tol_0.01",
+      "category": "HPC",
+      "ratio": 0.2451142857142857,
+      "rmse": 0.0006537108506729686,
+      "bytes": 274528
+    },
+    {
+      "method": "zfp_tol_0.001",
+      "category": "HPC",
+      "ratio": 0.29141428571428574,
+      "rmse": 8.161742396244989e-05,
+      "bytes": 326384
+    },
+    {
+      "method": "zfp_tol_0.0001",
+      "category": "HPC",
+      "ratio": 0.35314285714285715,
+      "rmse": 5.0906986552964015e-06,
+      "bytes": 395520
+    }
+  ],
+  "uci_metro_traffic": [
+    {
+      "method": "gzip",
+      "category": "Lossless",
+      "ratio": 0.124145,
+      "rmse": 0.0,
+      "bytes": 24829
+    },
+    {
+      "method": "parquet",
+      "category": "Lossless",
+      "ratio": 0.2106,
+      "rmse": 0.0,
+      "bytes": 42120
+    },
+    {
+      "method": "delta_zstd",
+      "category": "Lossless",
+      "ratio": 0.124725,
+      "rmse": 0.0,
+      "bytes": 24945
+    },
+    {
+      "method": "tracq_orig_8bit",
+      "category": "TRACQ",
+      "ratio": 0.02921,
+      "rmse": 37666485.25103014,
+      "bytes": 5842
+    },
+    {
+      "method": "tracq_orig_16bit",
+      "category": "TRACQ",
+      "ratio": 0.083185,
+      "rmse": 1261.3593863721658,
+      "bytes": 16637
+    },
+    {
+      "method": "tracq_enh_8bit",
+      "category": "TRACQ",
+      "ratio": 0.05278,
+      "rmse": 742.2116416639717,
+      "bytes": 10556
+    },
+    {
+      "method": "tracq_enh_16bit",
+      "category": "TRACQ",
+      "ratio": 0.10263,
+      "rmse": 1097.8212652787843,
+      "bytes": 20526
+    },
+    {
+      "method": "tracq_enh_8bit_anchors",
+      "category": "TRACQ",
+      "ratio": 0.056835,
+      "rmse": 180.33220487256827,
+      "bytes": 11367
+    },
+    {
+      "method": "tracq_enh_16bit_anchors",
+      "category": "TRACQ",
+      "ratio": 0.106945,
+      "rmse": 175.0040635696839,
+      "bytes": 21389
+    },
+    {
+      "method": "paa",
+      "category": "Symbolic",
+      "ratio": 0.0128,
+      "rmse": 868.1852353866343,
+      "bytes": 2560
+    },
+    {
+      "method": "pla",
+      "category": "Symbolic",
+      "ratio": 0.0256,
+      "rmse": 1692.2412421283389,
+      "bytes": 5120
+    },
+    {
+      "method": "sax",
+      "category": "Symbolic",
+      "ratio": 0.0064,
+      "rmse": 1688.6002165212067,
+      "bytes": 1280
+    },
+    {
+      "method": "gorilla_like",
+      "category": "Delta",
+      "ratio": 0.06296,
+      "rmse": 2483.2064204829176,
+      "bytes": 12592
+    },
+    {
+      "method": "zfp_tol_0.1",
+      "category": "HPC",
+      "ratio": 0.32572,
+      "rmse": 0.004702184395144153,
+      "bytes": 65144
+    },
+    {
+      "method": "zfp_tol_0.01",
+      "category": "HPC",
+      "ratio": 0.38616,
+      "rmse": 0.0005828704592441569,
+      "bytes": 77232
+    },
+    {
+      "method": "zfp_tol_0.001",
+      "category": "HPC",
+      "ratio": 0.44664,
+      "rmse": 7.361150590149624e-05,
+      "bytes": 89328
+    },
+    {
+      "method": "zfp_tol_0.0001",
+      "category": "HPC",
+      "ratio": 0.52724,
+      "rmse": 4.584182706551895e-06,
+      "bytes": 105448
+    }
+  ]
+}
