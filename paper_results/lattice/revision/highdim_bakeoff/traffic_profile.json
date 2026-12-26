@@ -1,0 +1,67 @@
+{
+ "dataset": "traffic",
+ "shape": [
+  862,
+  10000
+ ],
+ "zstd3": {
+  "total_s_profiled": 5.871919200000001,
+  "seconds": {
+   "seasonal_lag_detection": 2.3741992,
+   "predictor_scoring": 0.7570988000000001,
+   "corrcoef": 1.3449354,
+   "ordering_argmax": 0.006763700000000001,
+   "zstd": 0.1755354,
+   "correlation_ordering": 1.3516991
+  },
+  "shares": {
+   "seasonal_lag_detection": 0.4043310405224922,
+   "predictor_scoring": 0.1289354935265458,
+   "corrcoef": 0.22904528386562265,
+   "ordering_argmax": 0.0011518721170413926,
+   "zstd": 0.029894042138726973,
+   "correlation_ordering": 0.23019715598266405,
+   "selection_lag_plus_ordering": 0.6345281965051561
+  },
+  "all_totals": [
+   5.871919200000001,
+   6.5683647,
+   6.4127198000000005
+  ]
+ },
+ "zstd19": {
+  "total_s_profiled": 8.4812394,
+  "seconds": {
+   "seasonal_lag_detection": 1.4715548,
+   "predictor_scoring": 0.3362678,
+   "corrcoef": 0.631185,
+   "ordering_argmax": 0.0026748,
+   "zstd": 5.1733466,
+   "correlation_ordering": 0.6338598
+  },
+  "shares": {
+   "seasonal_lag_detection": 0.173507046623398,
+   "predictor_scoring": 0.03964842685610313,
+   "corrcoef": 0.0744213162995965,
+   "ordering_argmax": 0.00031537843395860283,
+   "zstd": 0.6099753062034778,
+   "correlation_ordering": 0.0747366947335551,
+   "selection_lag_plus_ordering": 0.2482437413569531
+  },
+  "all_totals": [
+   13.4668507,
+   9.9821331,
+   8.4812394
+  ]
+ },
+ "selection_share_zstd1": {
+  "t_bank": 2.604412599997886,
+  "t_p1": 0.2754170999978669,
+  "share": 0.894249820478487
+ },
+ "selection_share_zstd19": {
+  "t_bank": 7.7182437000010395,
+  "t_p1": 4.829343099998368,
+  "share": 0.37429507440951654
+ }
+}

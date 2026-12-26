@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python
+#!/usr/bin/env python
 """
 Real-World Dataset Benchmark for TRACQ Paper Revision.
 
@@ -52,7 +52,7 @@ if HAS_HDF5PLUGIN:
 # ============================================================================
 
 DATA_DIR = os.path.join(PROJECT_ROOT, "data", "processed")
-OUTPUT_DIR = os.path.join(PROJECT_ROOT, "paper_results", "realworld")
+OUTPUT_DIR = os.path.join(PROJECT_ROOT, "paper_results", "realworld" + ("_no_offset" if os.environ.get("NO_ZERO_OFFSET") else ""))
 
 DATASETS = {
     "uci_air_quality": {
@@ -138,7 +138,7 @@ def load_dataset(name, cfg):
     # reports RMSE against the *original* unmodified data.
     offsets = np.zeros(data.shape[0])
     for i in range(data.shape[0]):
-        if data[i, 0] == 0.0:
+        if data[i, 0] == 0.0 and not os.environ.get("NO_ZERO_OFFSET"):
             mean_abs = np.mean(np.abs(data[i]))
             offsets[i] = mean_abs if mean_abs > 0 else 1.0
             data[i] += offsets[i]

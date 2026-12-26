@@ -1,0 +1,712 @@
+{
+ "air_quality": [
+  {
+   "tol": 1e-05,
+   "file_bytes": 142383,
+   "payload_bytes": 138359,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 2.6366508987303556e-05,
+   "file_bytes": 145447,
+   "payload_bytes": 141423,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 6.951927961775606e-05,
+   "file_bytes": 141343,
+   "payload_bytes": 137319,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.00018329807108324357,
+   "file_bytes": 137108,
+   "payload_bytes": 133084,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.0004832930238571752,
+   "file_bytes": 137743,
+   "payload_bytes": 133719,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.0012742749857031334,
+   "file_bytes": 144246,
+   "payload_bytes": 140222,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.003359818286283781,
+   "file_bytes": 149940,
+   "payload_bytes": 145916,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.008858667904100823,
+   "file_bytes": 169216,
+   "payload_bytes": 165192,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.023357214690901212,
+   "file_bytes": 180608,
+   "payload_bytes": 176584,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.06158482110660261,
+   "file_bytes": 143177,
+   "payload_bytes": 139153,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.1623776739188721,
+   "file_bytes": 112516,
+   "payload_bytes": 108492,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 0.4281332398719396,
+   "file_bytes": 89095,
+   "payload_bytes": 85071,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 1.1288378916846884,
+   "file_bytes": 70405,
+   "payload_bytes": 66381,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 2.976351441631313,
+   "file_bytes": 55708,
+   "payload_bytes": 51684,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 7.847599703514606,
+   "file_bytes": 42136,
+   "payload_bytes": 38112,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 20.6913808111479,
+   "file_bytes": 30883,
+   "payload_bytes": 26859,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 54.555947811685144,
+   "file_bytes": 21202,
+   "payload_bytes": 17178,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 143.844988828766,
+   "file_bytes": 13958,
+   "payload_bytes": 9934,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 379.2690190732246,
+   "file_bytes": 10796,
+   "payload_bytes": 6772,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  },
+  {
+   "tol": 1000.0,
+   "file_bytes": 7048,
+   "payload_bytes": 3024,
+   "overhead_bytes": 4024,
+   "nbytes": 520000
+  }
+ ],
+ "appliances": [
+  {
+   "tol": 1e-05,
+   "file_bytes": 266127,
+   "payload_bytes": 262103,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 2.6366508987303556e-05,
+   "file_bytes": 271918,
+   "payload_bytes": 267894,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 6.951927961775606e-05,
+   "file_bytes": 287108,
+   "payload_bytes": 283084,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.00018329807108324357,
+   "file_bytes": 266855,
+   "payload_bytes": 262831,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.0004832930238571752,
+   "file_bytes": 249344,
+   "payload_bytes": 245320,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.0012742749857031334,
+   "file_bytes": 233782,
+   "payload_bytes": 229758,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.003359818286283781,
+   "file_bytes": 192628,
+   "payload_bytes": 188604,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.008858667904100823,
+   "file_bytes": 158089,
+   "payload_bytes": 154065,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.023357214690901212,
+   "file_bytes": 118178,
+   "payload_bytes": 114154,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.06158482110660261,
+   "file_bytes": 86187,
+   "payload_bytes": 82163,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.1623776739188721,
+   "file_bytes": 62775,
+   "payload_bytes": 58751,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 0.4281332398719396,
+   "file_bytes": 45328,
+   "payload_bytes": 41304,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 1.1288378916846884,
+   "file_bytes": 32100,
+   "payload_bytes": 28076,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 2.976351441631313,
+   "file_bytes": 22750,
+   "payload_bytes": 18726,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 7.847599703514606,
+   "file_bytes": 29664,
+   "payload_bytes": 25640,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 20.6913808111479,
+   "file_bytes": 19078,
+   "payload_bytes": 15054,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 54.555947811685144,
+   "file_bytes": 11365,
+   "payload_bytes": 7341,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 143.844988828766,
+   "file_bytes": 7047,
+   "payload_bytes": 3023,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 379.2690190732246,
+   "file_bytes": 5210,
+   "payload_bytes": 1186,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  },
+  {
+   "tol": 1000.0,
+   "file_bytes": 4299,
+   "payload_bytes": 275,
+   "overhead_bytes": 4024,
+   "nbytes": 1120000
+  }
+ ],
+ "metro_traffic": [
+  {
+   "tol": 1e-05,
+   "file_bytes": 33059,
+   "payload_bytes": 29035,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 2.6366508987303556e-05,
+   "file_bytes": 35346,
+   "payload_bytes": 31322,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 6.951927961775606e-05,
+   "file_bytes": 37888,
+   "payload_bytes": 33864,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.00018329807108324357,
+   "file_bytes": 41224,
+   "payload_bytes": 37200,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.0004832930238571752,
+   "file_bytes": 41839,
+   "payload_bytes": 37815,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.0012742749857031334,
+   "file_bytes": 41831,
+   "payload_bytes": 37807,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.003359818286283781,
+   "file_bytes": 38747,
+   "payload_bytes": 34723,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.008858667904100823,
+   "file_bytes": 35282,
+   "payload_bytes": 31258,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.023357214690901212,
+   "file_bytes": 46237,
+   "payload_bytes": 42213,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.06158482110660261,
+   "file_bytes": 44640,
+   "payload_bytes": 40616,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.1623776739188721,
+   "file_bytes": 40958,
+   "payload_bytes": 36934,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 0.4281332398719396,
+   "file_bytes": 35015,
+   "payload_bytes": 30991,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 1.1288378916846884,
+   "file_bytes": 25203,
+   "payload_bytes": 21179,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 2.976351441631313,
+   "file_bytes": 18476,
+   "payload_bytes": 14452,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 7.847599703514606,
+   "file_bytes": 14004,
+   "payload_bytes": 9980,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 20.6913808111479,
+   "file_bytes": 11163,
+   "payload_bytes": 7139,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 54.555947811685144,
+   "file_bytes": 9391,
+   "payload_bytes": 5367,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 143.844988828766,
+   "file_bytes": 7603,
+   "payload_bytes": 3579,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 379.2690190732246,
+   "file_bytes": 8391,
+   "payload_bytes": 4367,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  },
+  {
+   "tol": 1000.0,
+   "file_bytes": 6536,
+   "payload_bytes": 2512,
+   "overhead_bytes": 4024,
+   "nbytes": 200000
+  }
+ ],
+ "metropt3": [
+  {
+   "tol": 1e-05,
+   "file_bytes": 11822726,
+   "payload_bytes": 11818702,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 2.6366508987303556e-05,
+   "file_bytes": 13872489,
+   "payload_bytes": 13868465,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 6.951927961775606e-05,
+   "file_bytes": 15002975,
+   "payload_bytes": 14998951,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.00018329807108324357,
+   "file_bytes": 14509057,
+   "payload_bytes": 14505033,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.0004832930238571752,
+   "file_bytes": 12813777,
+   "payload_bytes": 12809753,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.0012742749857031334,
+   "file_bytes": 10647213,
+   "payload_bytes": 10643189,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.003359818286283781,
+   "file_bytes": 8121148,
+   "payload_bytes": 8117124,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.008858667904100823,
+   "file_bytes": 5791222,
+   "payload_bytes": 5787198,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.023357214690901212,
+   "file_bytes": 4313588,
+   "payload_bytes": 4309564,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.06158482110660261,
+   "file_bytes": 2661905,
+   "payload_bytes": 2657881,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.1623776739188721,
+   "file_bytes": 3242051,
+   "payload_bytes": 3238027,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 0.4281332398719396,
+   "file_bytes": 1984311,
+   "payload_bytes": 1980287,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 1.1288378916846884,
+   "file_bytes": 1203411,
+   "payload_bytes": 1199387,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 2.976351441631313,
+   "file_bytes": 701927,
+   "payload_bytes": 697903,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 7.847599703514606,
+   "file_bytes": 416209,
+   "payload_bytes": 412185,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 20.6913808111479,
+   "file_bytes": 177396,
+   "payload_bytes": 173372,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 54.555947811685144,
+   "file_bytes": 46213,
+   "payload_bytes": 42189,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 143.844988828766,
+   "file_bytes": 4160,
+   "payload_bytes": 136,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 379.2690190732246,
+   "file_bytes": 4160,
+   "payload_bytes": 136,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  },
+  {
+   "tol": 1000.0,
+   "file_bytes": 4158,
+   "payload_bytes": 134,
+   "overhead_bytes": 4024,
+   "nbytes": 182033760
+  }
+ ],
+ "electricity": [
+  {
+   "tol": 1e-05,
+   "file_bytes": 6912024,
+   "payload_bytes": 6908000,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 2.6366508987303556e-05,
+   "file_bytes": 8262299,
+   "payload_bytes": 8258275,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 6.951927961775606e-05,
+   "file_bytes": 8416476,
+   "payload_bytes": 8412452,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.00018329807108324357,
+   "file_bytes": 8472574,
+   "payload_bytes": 8468550,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.0004832930238571752,
+   "file_bytes": 8255628,
+   "payload_bytes": 8251604,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.0012742749857031334,
+   "file_bytes": 7913488,
+   "payload_bytes": 7909464,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.003359818286283781,
+   "file_bytes": 7196364,
+   "payload_bytes": 7192340,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.008858667904100823,
+   "file_bytes": 6478107,
+   "payload_bytes": 6474083,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.023357214690901212,
+   "file_bytes": 5717406,
+   "payload_bytes": 5713382,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.06158482110660261,
+   "file_bytes": 4951902,
+   "payload_bytes": 4947878,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.1623776739188721,
+   "file_bytes": 4229903,
+   "payload_bytes": 4225879,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 0.4281332398719396,
+   "file_bytes": 3523521,
+   "payload_bytes": 3519497,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 1.1288378916846884,
+   "file_bytes": 2834637,
+   "payload_bytes": 2830613,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 2.976351441631313,
+   "file_bytes": 2159453,
+   "payload_bytes": 2155429,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 7.847599703514606,
+   "file_bytes": 1555125,
+   "payload_bytes": 1551101,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 20.6913808111479,
+   "file_bytes": 995893,
+   "payload_bytes": 991869,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 54.555947811685144,
+   "file_bytes": 594152,
+   "payload_bytes": 590128,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 143.844988828766,
+   "file_bytes": 426742,
+   "payload_bytes": 422718,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 379.2690190732246,
+   "file_bytes": 217516,
+   "payload_bytes": 213492,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  },
+  {
+   "tol": 1000.0,
+   "file_bytes": 92500,
+   "payload_bytes": 88476,
+   "overhead_bytes": 4024,
+   "nbytes": 29600000
+  }
+ ]
+}

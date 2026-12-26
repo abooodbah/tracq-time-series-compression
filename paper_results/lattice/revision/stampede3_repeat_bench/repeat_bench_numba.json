@@ -1,0 +1,1512 @@
+{
+ "reps": 30,
+ "note": null,
+ "platform": {
+  "os": "Linux-5.14.0-687.66.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "python": "3.12.11",
+  "processor": "x86_64",
+  "machine": "x86_64",
+  "numpy": "1.26.4",
+  "zstandard": "0.23.0",
+  "logical_cpus": 112,
+  "zfpy": "unknown",
+  "numba": "0.60.0",
+  "llvmlite": "0.43.0",
+  "scipy": "1.13.1",
+  "pandas": "2.2.3",
+  "python_executable": "python3",
+  "OMP_NUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "1"
+ },
+ "started": "Wed Dec  2 14:21:02 2026",
+ "codecs": {
+  "tracq_fast_p1_z1_eps0.001": "lattice.encode/decode, mode abs, predictors p1, zstd 1",
+  "tracq_fast_p1_z1_eps0.001_numba": "lattice_numba.encode_fast/decode_fast, same settings",
+  "zfp_tol_0.001": "repeat_bench.codecs_for zfp tolerance 1e-3"
+ },
+ "identity_check": {
+  "uci/uci_air_quality": [
+   {
+    "mode": "abs",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 22353,
+    "n_escapes": 0
+   },
+   {
+    "mode": "abs",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 48235,
+    "n_escapes": 988
+   },
+   {
+    "mode": "abs",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 138984,
+    "n_escapes": 19706
+   },
+   {
+    "mode": "rel",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 46206,
+    "n_escapes": 1179
+   },
+   {
+    "mode": "rel",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 100963,
+    "n_escapes": 9734
+   },
+   {
+    "mode": "rel",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 242867,
+    "n_escapes": 45122
+   }
+  ],
+  "uci/uci_appliances_energy": [
+   {
+    "mode": "abs",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 32770,
+    "n_escapes": 0
+   },
+   {
+    "mode": "abs",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 82105,
+    "n_escapes": 5892
+   },
+   {
+    "mode": "abs",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 149630,
+    "n_escapes": 16591
+   },
+   {
+    "mode": "rel",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 38037,
+    "n_escapes": 1478
+   },
+   {
+    "mode": "rel",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 100968,
+    "n_escapes": 11079
+   },
+   {
+    "mode": "rel",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 179113,
+    "n_escapes": 24630
+   }
+  ],
+  "uci/uci_metro_traffic": [
+   {
+    "mode": "abs",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 6194,
+    "n_escapes": 0
+   },
+   {
+    "mode": "abs",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 13657,
+    "n_escapes": 790
+   },
+   {
+    "mode": "abs",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 32241,
+    "n_escapes": 5059
+   },
+   {
+    "mode": "rel",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 8287,
+    "n_escapes": 334
+   },
+   {
+    "mode": "rel",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 20224,
+    "n_escapes": 2548
+   },
+   {
+    "mode": "rel",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 32305,
+    "n_escapes": 5076
+   }
+  ],
+  "fig6/50x500": [
+   {
+    "mode": "abs",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 13840,
+    "n_escapes": 0
+   },
+   {
+    "mode": "abs",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 26862,
+    "n_escapes": 535
+   },
+   {
+    "mode": "abs",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 91176,
+    "n_escapes": 15549
+   },
+   {
+    "mode": "rel",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 8460,
+    "n_escapes": 0
+   },
+   {
+    "mode": "rel",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 18144,
+    "n_escapes": 9
+   },
+   {
+    "mode": "rel",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 38479,
+    "n_escapes": 2560
+   }
+  ],
+  "fig6/100x1000": [
+   {
+    "mode": "abs",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 47037,
+    "n_escapes": 0
+   },
+   {
+    "mode": "abs",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 94738,
+    "n_escapes": 1434
+   },
+   {
+    "mode": "abs",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 315500,
+    "n_escapes": 52371
+   },
+   {
+    "mode": "rel",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 31219,
+    "n_escapes": 0
+   },
+   {
+    "mode": "rel",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 69687,
+    "n_escapes": 69
+   },
+   {
+    "mode": "rel",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 149505,
+    "n_escapes": 10238
+   }
+  ],
+  "fig6/200x2000": [
+   {
+    "mode": "abs",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 168137,
+    "n_escapes": 0
+   },
+   {
+    "mode": "abs",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 348138,
+    "n_escapes": 4329
+   },
+   {
+    "mode": "abs",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 1157036,
+    "n_escapes": 183065
+   },
+   {
+    "mode": "rel",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 117203,
+    "n_escapes": 0
+   },
+   {
+    "mode": "rel",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 270246,
+    "n_escapes": 259
+   },
+   {
+    "mode": "rel",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 586382,
+    "n_escapes": 40866
+   }
+  ],
+  "fig6/500x5000": [
+   {
+    "mode": "abs",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 969454,
+    "n_escapes": 0
+   },
+   {
+    "mode": "abs",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 2046603,
+    "n_escapes": 20456
+   },
+   {
+    "mode": "abs",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 6534691,
+    "n_escapes": 966161
+   },
+   {
+    "mode": "rel",
+    "eps": 0.01,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 713367,
+    "n_escapes": 0
+   },
+   {
+    "mode": "rel",
+    "eps": 0.001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 1660716,
+    "n_escapes": 1683
+   },
+   {
+    "mode": "rel",
+    "eps": 0.0001,
+    "blob_identical": true,
+    "decode_bit_identical": true,
+    "blob_bytes": 3654082,
+    "n_escapes": 255616
+   }
+  ]
+ },
+ "jit_compile": {
+  "cold_empty_cache": {
+   "import_numpy_s": 0.28934505302459,
+   "import_numba_s": 0.44067145814187825,
+   "import_tracq_lattice_numba_s": 0.05054723215289414,
+   "input_shape": [
+    50,
+    500
+   ],
+   "numba": "0.60.0",
+   "numpy": "1.26.4",
+   "numba_cache_dir": "/tmp/tracq_numba_cold_8ed7h63e",
+   "encode_first_s": 0.812516933074221,
+   "encode_second_s": 0.0002879409585148096,
+   "decode_first_s": 0.24979682685807347,
+   "decode_second_s": 0.00023278710432350636,
+   "signatures": {
+    "encode": [
+     "(Array(float64, 2, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True))"
+    ],
+    "decode": [
+     "(Array(uint8, 2, 'C', True, aligned=True), Array(int64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Array(uint32, 1, 'C', True, aligned=True), Array(int64, 1, 'C', True, aligned=True), int64)"
+    ]
+   },
+   "encode_compile_s": 0.8122289921157062,
+   "decode_compile_s": 0.24956403975374997,
+   "cache_files_before": 0,
+   "cache_files_after": 4
+  },
+  "warm_populated_cache": {
+   "import_numpy_s": 0.2538806591182947,
+   "import_numba_s": 0.3719123681075871,
+   "import_tracq_lattice_numba_s": 0.0397113380022347,
+   "input_shape": [
+    50,
+    500
+   ],
+   "numba": "0.60.0",
+   "numpy": "1.26.4",
+   "numba_cache_dir": "/tmp/tracq_numba_cold_8ed7h63e",
+   "encode_first_s": 0.28462807601317763,
+   "encode_second_s": 0.00028623384423553944,
+   "decode_first_s": 0.003553559072315693,
+   "decode_second_s": 0.0002255910076200962,
+   "signatures": {
+    "encode": [
+     "(Array(float64, 2, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True))"
+    ],
+    "decode": [
+     "(Array(uint8, 2, 'C', True, aligned=True), Array(int64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Array(uint32, 1, 'C', True, aligned=True), Array(int64, 1, 'C', True, aligned=True), int64)"
+    ]
+   },
+   "encode_compile_s": 0.2843418421689421,
+   "decode_compile_s": 0.0033279680646955967
+  },
+  "warm_cache_after_runtime_init": {
+   "import_numpy_s": 0.2577634318731725,
+   "import_numba_s": 0.35757084703072906,
+   "import_tracq_lattice_numba_s": 0.03475727792829275,
+   "input_shape": [
+    50,
+    500
+   ],
+   "numba": "0.60.0",
+   "numpy": "1.26.4",
+   "numba_cache_dir": "/tmp/tracq_numba_cold_8ed7h63e",
+   "numba_runtime_init_s": 0.30482324003241956,
+   "encode_first_s": 0.0044485400430858135,
+   "encode_second_s": 0.00027322000823915005,
+   "decode_first_s": 0.003508406924083829,
+   "decode_second_s": 0.00022543803788721561,
+   "signatures": {
+    "encode": [
+     "(Array(float64, 2, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True))"
+    ],
+    "decode": [
+     "(Array(uint8, 2, 'C', True, aligned=True), Array(int64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Array(uint32, 1, 'C', True, aligned=True), Array(int64, 1, 'C', True, aligned=True), int64)"
+    ]
+   },
+   "encode_compile_s": 0.0041753200348466635,
+   "decode_compile_s": 0.0032829688861966133
+  },
+  "method": "fresh subprocess per row, NUMBA_CACHE_DIR = new empty temp dir; *_compile_s = first call - second call. cold: empty cache (Numba start-up + compile + cache write). warm: same dir after the cold run filled it (Numba start-up + cache load). warm_cache_after_runtime_init: a trivial uncached njit call first takes the one-time start-up (numba_runtime_init_s), so the first encode/decode calls show the cache load alone"
+ },
+ "kernel_signatures_main_process": {
+  "encode": [
+   "(Array(float64, 2, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True))"
+  ],
+  "decode": [
+   "(Array(uint8, 2, 'C', True, aligned=True), Array(int64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Array(uint32, 1, 'C', True, aligned=True), Array(int64, 1, 'C', True, aligned=True), int64)"
+  ]
+ },
+ "uci": {
+  "uci_air_quality": {
+   "mb": 0.52,
+   "shape": [
+    13,
+    5000
+   ],
+   "codecs": {
+    "tracq_fast_p1_z1_eps0.001": {
+     "enc_mbs": {
+      "mean": 535.1690789264674,
+      "sd": 16.285916618992882,
+      "min": 482.79215566371784,
+      "max": 559.032100140948,
+      "ci95_lo": 529.0878177182047,
+      "ci95_hi": 541.25034013473,
+      "ci95_halfwidth_pct": 1.1363252190245166,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 717.3123260018666,
+      "sd": 25.899383950835954,
+      "min": 651.1656706249856,
+      "max": 771.8751739428109,
+      "ci95_lo": 707.6413370963702,
+      "ci95_hi": 726.983314907363,
+      "ci95_halfwidth_pct": 1.3482256689216885,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0009725666682546337,
+      "sd": 3.1005486632859584e-05,
+      "min": 0.0009301791433244944,
+      "max": 0.0010770680382847786,
+      "ci95_lo": 0.0009609890292727527,
+      "ci95_hi": 0.0009841443072365148,
+      "ci95_halfwidth_pct": 1.190421115568171,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0007258550263941288,
+      "sd": 2.6593803880095446e-05,
+      "min": 0.0006736840587109327,
+      "max": 0.0007985678967088461,
+      "ci95_lo": 0.0007159247368255598,
+      "ci95_hi": 0.0007357853159626978,
+      "ci95_halfwidth_pct": 1.3680816702338303,
+      "n": 30
+     },
+     "bytes": 48235,
+     "size_identical_all_reps": true
+    },
+    "tracq_fast_p1_z1_eps0.001_numba": {
+     "enc_mbs": {
+      "mean": 1023.0724336032891,
+      "sd": 105.32024387432519,
+      "min": 505.1584946098902,
+      "max": 1111.9567849695995,
+      "ci95_lo": 983.7452082157564,
+      "ci95_hi": 1062.3996589908218,
+      "ci95_halfwidth_pct": 3.844031379969954,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 1792.332395170699,
+      "sd": 64.08209478300716,
+      "min": 1650.2114641729818,
+      "max": 1897.6296814856921,
+      "ci95_lo": 1768.4037477224101,
+      "ci95_hi": 1816.261042618988,
+      "ci95_halfwidth_pct": 1.3350563496348657,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0005179007925714056,
+      "sd": 9.84497272755386e-05,
+      "min": 0.0004676440730690956,
+      "max": 0.0010293798986822367,
+      "ci95_lo": 0.0004811390602445582,
+      "ci95_hi": 0.000554662524898253,
+      "ci95_halfwidth_pct": 7.098218974395347,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0002904883973921339,
+      "sd": 1.0530259239451582e-05,
+      "min": 0.00027402606792747974,
+      "max": 0.0003151111304759979,
+      "ci95_lo": 0.000286556333970469,
+      "ci95_hi": 0.0002944204608137988,
+      "ci95_halfwidth_pct": 1.3536042943419049,
+      "n": 30
+     },
+     "bytes": 48235,
+     "size_identical_all_reps": true
+    },
+    "zfp_tol_0.001": {
+     "enc_mbs": {
+      "mean": 218.60898791071907,
+      "sd": 0.8904286016800806,
+      "min": 215.48848486532592,
+      "max": 220.02171407618698,
+      "ci95_lo": 218.2764964065068,
+      "ci95_hi": 218.94147941493134,
+      "ci95_halfwidth_pct": 0.15209416016694927,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 212.12006764674237,
+      "sd": 1.3072405072955646,
+      "min": 209.70110125558716,
+      "max": 215.28373819624707,
+      "ci95_lo": 211.63193601909944,
+      "ci95_hi": 212.6081992743853,
+      "ci95_halfwidth_pct": 0.23012043747593625,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.002378714573569596,
+      "sd": 9.742324124175984e-06,
+      "min": 0.002363403094932437,
+      "max": 0.002413121983408928,
+      "ci95_lo": 0.002375076729955342,
+      "ci95_hi": 0.00238235241718385,
+      "ci95_halfwidth_pct": 0.15293317048941676,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.002451531635597348,
+      "sd": 1.508067004066413e-05,
+      "min": 0.002415416995063424,
+      "max": 0.002479719929397106,
+      "ci95_lo": 0.00244590042085774,
+      "ci95_hi": 0.002457162850336956,
+      "ci95_halfwidth_pct": 0.22970189973648414,
+      "n": 30
+     },
+     "bytes": 195648,
+     "size_identical_all_reps": true
+    }
+   },
+   "ratios": {
+    "numba_bytes_equal_numpy": true,
+    "enc_numba_over_numpy": 1.9116807638728694,
+    "dec_numba_over_numpy": 2.498677814670698,
+    "enc_numba_over_zfp": 4.679919354556075,
+    "dec_numba_over_zfp": 8.44961259467251
+   }
+  },
+  "uci_appliances_energy": {
+   "mb": 1.12,
+   "shape": [
+    28,
+    5000
+   ],
+   "codecs": {
+    "tracq_fast_p1_z1_eps0.001": {
+     "enc_mbs": {
+      "mean": 445.79351679737835,
+      "sd": 10.094350900342363,
+      "min": 414.60289787429934,
+      "max": 461.68109589630103,
+      "ci95_lo": 442.02422422460086,
+      "ci95_hi": 449.56280937015583,
+      "ci95_halfwidth_pct": 0.8455243135558439,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 714.012235928627,
+      "sd": 10.042261452494412,
+      "min": 696.710236712958,
+      "max": 735.9473920774899,
+      "ci95_lo": 710.2623938753362,
+      "ci95_hi": 717.7620779819177,
+      "ci95_halfwidth_pct": 0.5251789625725068,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0025136512238532306,
+      "sd": 5.839456344272887e-05,
+      "min": 0.0024259169586002827,
+      "max": 0.002701380057260394,
+      "ci95_lo": 0.0024918463355104053,
+      "ci95_hi": 0.002535456112196056,
+      "ci95_halfwidth_pct": 0.8674587840949537,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0015688977126652995,
+      "sd": 2.1858351442433206e-05,
+      "min": 0.0015218479093164206,
+      "max": 0.0016075549647212029,
+      "ci95_lo": 0.0015607356700972797,
+      "ci95_hi": 0.0015770597552333193,
+      "ci95_halfwidth_pct": 0.5202405805126616,
+      "n": 30
+     },
+     "bytes": 82105,
+     "size_identical_all_reps": true
+    },
+    "tracq_fast_p1_z1_eps0.001_numba": {
+     "enc_mbs": {
+      "mean": 811.829065023819,
+      "sd": 14.148959798499298,
+      "min": 790.3192338852774,
+      "max": 840.7443523672682,
+      "ci95_lo": 806.5457566063158,
+      "ci95_hi": 817.1123734413222,
+      "ci95_halfwidth_pct": 0.650790744643797,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 1717.699474736124,
+      "sd": 35.52924799768919,
+      "min": 1649.2485931086503,
+      "max": 1798.850382673705,
+      "ci95_lo": 1704.4326354993866,
+      "ci95_hi": 1730.9663139728616,
+      "ci95_halfwidth_pct": 0.772360906658346,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0013800036472578843,
+      "sd": 2.391691901623003e-05,
+      "min": 0.0013321528676897287,
+      "max": 0.0014171488583087921,
+      "ci95_lo": 0.0013710729229248775,
+      "ci95_hi": 0.0013889343715908912,
+      "ci95_halfwidth_pct": 0.6471522267895778,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0006523037406926354,
+      "sd": 1.3450226434665094e-05,
+      "min": 0.0006226198747754097,
+      "max": 0.0006790971383452415,
+      "ci95_lo": 0.0006472813436011455,
+      "ci95_hi": 0.0006573261377841253,
+      "ci95_halfwidth_pct": 0.7699476146123331,
+      "n": 30
+     },
+     "bytes": 82105,
+     "size_identical_all_reps": true
+    },
+    "zfp_tol_0.001": {
+     "enc_mbs": {
+      "mean": 274.60050997179405,
+      "sd": 0.6220363938253696,
+      "min": 273.4881651120617,
+      "max": 275.9217425464885,
+      "ci95_lo": 274.3682377650528,
+      "ci95_hi": 274.8327821785353,
+      "ci95_halfwidth_pct": 0.08458549722472451,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 248.34295511475193,
+      "sd": 1.9915902082112051,
+      "min": 244.8124855888352,
+      "max": 253.56989273802222,
+      "ci95_lo": 247.59928310909854,
+      "ci95_hi": 249.08662712040532,
+      "ci95_halfwidth_pct": 0.29945363471646586,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.004078672523610294,
+      "sd": 9.238305101405405e-06,
+      "min": 0.004059121944010258,
+      "max": 0.004095241194590926,
+      "ci95_lo": 0.004075222883792186,
+      "ci95_hi": 0.004082122163428402,
+      "ci95_halfwidth_pct": 0.08457751383910915,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.004510171369959911,
+      "sd": 3.5991145624742105e-05,
+      "min": 0.00441692816093564,
+      "max": 0.004574930062517524,
+      "ci95_lo": 0.004496732055314678,
+      "ci95_hi": 0.004523610684605144,
+      "ci95_halfwidth_pct": 0.29797791575606125,
+      "n": 30
+     },
+     "bytes": 326384,
+     "size_identical_all_reps": true
+    }
+   },
+   "ratios": {
+    "numba_bytes_equal_numpy": true,
+    "enc_numba_over_numpy": 1.8210876435711172,
+    "dec_numba_over_numpy": 2.4057003343957066,
+    "enc_numba_over_zfp": 2.9564004273233397,
+    "dec_numba_over_zfp": 6.916642648237901
+   }
+  },
+  "uci_metro_traffic": {
+   "mb": 0.2,
+   "shape": [
+    5,
+    5000
+   ],
+   "codecs": {
+    "tracq_fast_p1_z1_eps0.001": {
+     "enc_mbs": {
+      "mean": 444.43594839047677,
+      "sd": 23.252264526782056,
+      "min": 373.19697964475205,
+      "max": 471.7538443288331,
+      "ci95_lo": 435.7534101226537,
+      "ci95_hi": 453.11848665829984,
+      "ci95_halfwidth_pct": 1.9536084556766566,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 682.4033392691682,
+      "sd": 23.86970971271452,
+      "min": 627.1636648248309,
+      "max": 715.4737231736957,
+      "ci95_lo": 673.4902431798062,
+      "ci95_hi": 691.3164353585303,
+      "ci95_halfwidth_pct": 1.306133129258667,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0004512857800970475,
+      "sd": 2.5326480920364334e-05,
+      "min": 0.00042394991032779217,
+      "max": 0.0005359100177884102,
+      "ci95_lo": 0.00044182871669889653,
+      "ci95_hi": 0.0004607428434951985,
+      "ci95_halfwidth_pct": 2.095581960530035,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0002934373449534178,
+      "sd": 1.0523398060392295e-05,
+      "min": 0.00027953507378697395,
+      "max": 0.00031889602541923523,
+      "ci95_lo": 0.000289507843538119,
+      "ci95_hi": 0.00029736684636871657,
+      "ci95_halfwidth_pct": 1.3391279204501267,
+      "n": 30
+     },
+     "bytes": 13657,
+     "size_identical_all_reps": true
+    },
+    "tracq_fast_p1_z1_eps0.001_numba": {
+     "enc_mbs": {
+      "mean": 893.8888899726245,
+      "sd": 67.02784617116934,
+      "min": 728.0932196968092,
+      "max": 988.6454064468459,
+      "ci95_lo": 868.860280878632,
+      "ci95_hi": 918.917499066617,
+      "ci95_halfwidth_pct": 2.7999686957468564,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 1558.9310479750945,
+      "sd": 116.03733162687516,
+      "min": 1257.9957429920025,
+      "max": 1691.4747432739246,
+      "ci95_lo": 1515.6019962525845,
+      "ci95_hi": 1602.2600996976046,
+      "ci95_halfwidth_pct": 2.7794078371067354,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0002250698007022341,
+      "sd": 1.8400169524627226e-05,
+      "min": 0.0002022970002144575,
+      "max": 0.0002746901009231806,
+      "ci95_lo": 0.00021819906448434893,
+      "ci95_hi": 0.0002319405369201193,
+      "ci95_halfwidth_pct": 3.0527135121851003,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0001290575989211599,
+      "sd": 1.0664075814594789e-05,
+      "min": 0.00011824001558125019,
+      "max": 0.00015898304991424084,
+      "ci95_lo": 0.00012507556756913656,
+      "ci95_hi": 0.00013303963027318322,
+      "ci95_halfwidth_pct": 3.0854683376342016,
+      "n": 30
+     },
+     "bytes": 13657,
+     "size_identical_all_reps": true
+    },
+    "zfp_tol_0.001": {
+     "enc_mbs": {
+      "mean": 155.00351079101983,
+      "sd": 1.5303167051610194,
+      "min": 150.79124034902384,
+      "max": 156.7611868755396,
+      "ci95_lo": 154.43208114212928,
+      "ci95_hi": 155.5749404399104,
+      "ci95_halfwidth_pct": 0.3686559394522219,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 176.50513564237255,
+      "sd": 1.563702115043562,
+      "min": 172.27537781040138,
+      "max": 179.1857684948135,
+      "ci95_lo": 175.92123967655365,
+      "ci95_hi": 177.08903160819145,
+      "ci95_halfwidth_pct": 0.3308096184815565,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0012904160267983875,
+      "sd": 1.2854430637235921e-05,
+      "min": 0.0012758260127156973,
+      "max": 0.0013263369910418987,
+      "ci95_lo": 0.0012856161035139123,
+      "ci95_hi": 0.0012952159500828626,
+      "ci95_halfwidth_pct": 0.37196711640231034,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0011331978642071287,
+      "sd": 1.0084848865678104e-05,
+      "min": 0.0011161600705236197,
+      "max": 0.0011609320063143969,
+      "ci95_lo": 0.0011294321197524064,
+      "ci95_hi": 0.001136963608661851,
+      "ci95_halfwidth_pct": 0.33231129122864767,
+      "n": 30
+     },
+     "bytes": 89328,
+     "size_identical_all_reps": true
+    }
+   },
+   "ratios": {
+    "numba_bytes_equal_numpy": true,
+    "enc_numba_over_numpy": 2.01128845047265,
+    "dec_numba_over_numpy": 2.284471599515704,
+    "enc_numba_over_zfp": 5.766894474911546,
+    "dec_numba_over_zfp": 8.832213534759331
+   }
+  }
+ },
+ "fig6": {
+  "50x500": {
+   "mb": 0.2,
+   "shape": [
+    50,
+    500
+   ],
+   "codecs": {
+    "tracq_fast_p1_z1_eps0.001": {
+     "enc_mbs": {
+      "mean": 466.7494520902,
+      "sd": 28.048772350938854,
+      "min": 379.8005829253799,
+      "max": 506.9476908622426,
+      "ci95_lo": 456.2758683658285,
+      "ci95_hi": 477.2230358145715,
+      "ci95_halfwidth_pct": 2.2439413002990416,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 413.17736155683,
+      "sd": 9.293124243945094,
+      "min": 383.9131818645004,
+      "max": 430.19450508725157,
+      "ci95_lo": 409.70725193448544,
+      "ci95_hi": 416.6474711791746,
+      "ci95_halfwidth_pct": 0.8398595724773954,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0004301113619779547,
+      "sd": 2.79473567504745e-05,
+      "min": 0.00039451802149415016,
+      "max": 0.0005265921354293823,
+      "ci95_lo": 0.0004196756474611596,
+      "ci95_hi": 0.00044054707649474983,
+      "ci95_halfwidth_pct": 2.4262819909719027,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.00048429516609758136,
+      "sd": 1.1117510490526616e-05,
+      "min": 0.0004649059846997261,
+      "max": 0.0005209511145949364,
+      "ci95_lo": 0.00048014381945494616,
+      "ci95_hi": 0.0004884465127402165,
+      "ci95_halfwidth_pct": 0.8571934913343181,
+      "n": 30
+     },
+     "bytes": 26862,
+     "size_identical_all_reps": true
+    },
+    "tracq_fast_p1_z1_eps0.001_numba": {
+     "enc_mbs": {
+      "mean": 952.8825290108275,
+      "sd": 54.85381001657155,
+      "min": 766.9420112426162,
+      "max": 1004.3136232263616,
+      "ci95_lo": 932.3997797260768,
+      "ci95_hi": 973.3652782955783,
+      "ci95_halfwidth_pct": 2.1495565991763503,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 1405.0015478641108,
+      "sd": 91.58517532697849,
+      "min": 1134.6678121747218,
+      "max": 1473.730779075952,
+      "ci95_lo": 1370.8030813609505,
+      "ci95_hi": 1439.200014367271,
+      "ci95_halfwidth_pct": 2.434051873832377,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.00021064983836064735,
+      "sd": 1.3707264854769187e-05,
+      "min": 0.0001991409808397293,
+      "max": 0.0002607759088277817,
+      "ci95_lo": 0.0002055314615457079,
+      "ci95_hi": 0.0002157682151755868,
+      "ci95_halfwidth_pct": 2.429803343203339,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.00014301766641438006,
+      "sd": 1.065325368757713e-05,
+      "min": 0.000135709997266531,
+      "max": 0.00017626304179430008,
+      "ci95_lo": 0.0001390396761109979,
+      "ci95_hi": 0.00014699565671776223,
+      "ci95_halfwidth_pct": 2.7814677746568104,
+      "n": 30
+     },
+     "bytes": 26862,
+     "size_identical_all_reps": true
+    },
+    "zfp_tol_0.001": {
+     "enc_mbs": {
+      "mean": 255.8860468891809,
+      "sd": 1.353970092120131,
+      "min": 251.74396570394626,
+      "max": 257.86423125704516,
+      "ci95_lo": 255.3804661477963,
+      "ci95_hi": 256.3916276305655,
+      "ci95_halfwidth_pct": 0.19758042594778277,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 229.44534266428494,
+      "sd": 2.7849064967769905,
+      "min": 222.7669733906844,
+      "max": 236.3773015523145,
+      "ci95_lo": 228.4054414880909,
+      "ci95_hi": 230.48524384047897,
+      "ci95_halfwidth_pct": 0.4532239199623114,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0007816191917906205,
+      "sd": 4.160420794223335e-06,
+      "min": 0.0007756019476801157,
+      "max": 0.000794457970187068,
+      "ci95_lo": 0.0007800656651345615,
+      "ci95_hi": 0.0007831727184466795,
+      "ci95_halfwidth_pct": 0.19875748604637114,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0008717916595439116,
+      "sd": 1.0601808034832405e-05,
+      "min": 0.0008461049292236567,
+      "max": 0.0008977991528809071,
+      "ci95_lo": 0.0008678328793629738,
+      "ci95_hi": 0.0008757504397248493,
+      "ci95_halfwidth_pct": 0.4540970468803104,
+      "n": 30
+     },
+     "bytes": 63168,
+     "size_identical_all_reps": true
+    }
+   },
+   "ratios": {
+    "numba_bytes_equal_numpy": true,
+    "enc_numba_over_numpy": 2.0415289717933756,
+    "dec_numba_over_numpy": 3.4004804681702323,
+    "enc_numba_over_zfp": 3.7238549760530777,
+    "dec_numba_over_zfp": 6.123469457036884
+   }
+  },
+  "100x1000": {
+   "mb": 0.8,
+   "shape": [
+    100,
+    1000
+   ],
+   "codecs": {
+    "tracq_fast_p1_z1_eps0.001": {
+     "enc_mbs": {
+      "mean": 592.5105606219942,
+      "sd": 13.48836468884999,
+      "min": 554.9470102002169,
+      "max": 616.0196146728528,
+      "ci95_lo": 587.4739224723463,
+      "ci95_hi": 597.547198771642,
+      "ci95_halfwidth_pct": 0.8500503593320905,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 546.2618427044711,
+      "sd": 5.941617102000955,
+      "min": 523.7946247225324,
+      "max": 553.773908766182,
+      "ci95_lo": 544.043206416317,
+      "ci95_hi": 548.4804789926251,
+      "ci95_halfwidth_pct": 0.4061488675778369,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0013508760991195838,
+      "sd": 3.133428573147261e-05,
+      "min": 0.001298659946769476,
+      "max": 0.0014415790792554617,
+      "ci95_lo": 0.00133917568453652,
+      "ci95_hi": 0.0013625765137026476,
+      "ci95_halfwidth_pct": 0.8661352873656758,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.001464669864314298,
+      "sd": 1.6240785044227857e-05,
+      "min": 0.0014446328859776258,
+      "max": 0.0015273161698132753,
+      "ci95_lo": 0.001458605455513014,
+      "ci95_hi": 0.0014707342731155818,
+      "ci95_halfwidth_pct": 0.41404612391086326,
+      "n": 30
+     },
+     "bytes": 94738,
+     "size_identical_all_reps": true
+    },
+    "tracq_fast_p1_z1_eps0.001_numba": {
+     "enc_mbs": {
+      "mean": 1325.977277047286,
+      "sd": 44.28547885163956,
+      "min": 1159.5632762569176,
+      "max": 1377.7164443899128,
+      "ci95_lo": 1309.4408074748128,
+      "ci95_hi": 1342.513746619759,
+      "ci95_halfwidth_pct": 1.2471156073878595,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 1691.6602354290555,
+      "sd": 41.96936584384163,
+      "min": 1549.1532283814608,
+      "max": 1737.5886560286594,
+      "ci95_lo": 1675.9886166671192,
+      "ci95_hi": 1707.3318541909919,
+      "ci95_halfwidth_pct": 0.9264046310080383,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0006040335477640232,
+      "sd": 2.186833447686519e-05,
+      "min": 0.0005806710105389357,
+      "max": 0.0006899149157106876,
+      "ci95_lo": 0.000595867777469683,
+      "ci95_hi": 0.0006121993180583634,
+      "ci95_halfwidth_pct": 1.351873637576551,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.00047320406107852854,
+      "sd": 1.2343842304294886e-05,
+      "min": 0.00046040816232562065,
+      "max": 0.0005164111498743296,
+      "ci95_lo": 0.00046859479461093057,
+      "ci95_hi": 0.0004778133275461265,
+      "ci95_halfwidth_pct": 0.9740547148079196,
+      "n": 30
+     },
+     "bytes": 94738,
+     "size_identical_all_reps": true
+    },
+    "zfp_tol_0.001": {
+     "enc_mbs": {
+      "mean": 269.48335750893307,
+      "sd": 0.7204595812619083,
+      "min": 267.8987376228437,
+      "max": 270.625194389289,
+      "ci95_lo": 269.2143334800037,
+      "ci95_hi": 269.75238153786245,
+      "ci95_halfwidth_pct": 0.09982955215349419,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 238.88853281118907,
+      "sd": 2.846261305180823,
+      "min": 232.83151548991893,
+      "max": 243.38317060560584,
+      "ci95_lo": 237.82572137301742,
+      "ci95_hi": 239.95134424936072,
+      "ci95_halfwidth_pct": 0.4448984744745597,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0029686639783903955,
+      "sd": 7.949297140580815e-06,
+      "min": 0.0029561179690063,
+      "max": 0.002986202947795391,
+      "ci95_lo": 0.002965695662055189,
+      "ci95_hi": 0.002971632294725602,
+      "ci95_halfwidth_pct": 0.09998828957448759,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0033493033687894544,
+      "sd": 4.004394649568462e-05,
+      "min": 0.0032869980204850435,
+      "max": 0.0034359609708189964,
+      "ci95_lo": 0.003334350713427953,
+      "ci95_hi": 0.003364256024150956,
+      "ci95_halfwidth_pct": 0.4464407584227289,
+      "n": 30
+     },
+     "bytes": 245496,
+     "size_identical_all_reps": true
+    }
+   },
+   "ratios": {
+    "numba_bytes_equal_numpy": true,
+    "enc_numba_over_numpy": 2.237896444673201,
+    "dec_numba_over_numpy": 3.0967937043778613,
+    "enc_numba_over_zfp": 4.9204421724014304,
+    "dec_numba_over_zfp": 7.081378982582213
+   }
+  },
+  "200x2000": {
+   "mb": 3.2,
+   "shape": [
+    200,
+    2000
+   ],
+   "codecs": {
+    "tracq_fast_p1_z1_eps0.001": {
+     "enc_mbs": {
+      "mean": 635.2662107734953,
+      "sd": 14.046325072805635,
+      "min": 572.4105647370501,
+      "max": 646.8728840955838,
+      "ci95_lo": 630.0212267924105,
+      "ci95_hi": 640.5111947545802,
+      "ci95_halfwidth_pct": 0.825635598452267,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 704.1830808984244,
+      "sd": 2.6190383412907425,
+      "min": 698.3903132769868,
+      "max": 709.178521427891,
+      "ci95_lo": 703.2051159093817,
+      "ci95_hi": 705.161045887467,
+      "ci95_halfwidth_pct": 0.13887936469518583,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0050398422327513496,
+      "sd": 0.00012094714252564556,
+      "min": 0.004946876084432006,
+      "max": 0.005590392975136638,
+      "ci95_lo": 0.0049946798275089166,
+      "ci95_hi": 0.0050850046379937825,
+      "ci95_halfwidth_pct": 0.8961075199724567,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.004544333554804325,
+      "sd": 1.6906853157399905e-05,
+      "min": 0.004512262996286154,
+      "max": 0.0045819650404155254,
+      "ci95_lo": 0.004538020432082084,
+      "ci95_hi": 0.004550646677526566,
+      "ci95_halfwidth_pct": 0.1389229607841368,
+      "n": 30
+     },
+     "bytes": 348138,
+     "size_identical_all_reps": true
+    },
+    "tracq_fast_p1_z1_eps0.001_numba": {
+     "enc_mbs": {
+      "mean": 1500.1986887481714,
+      "sd": 17.07234805948334,
+      "min": 1473.9370308800953,
+      "max": 1525.2273511834974,
+      "ci95_lo": 1493.82376921389,
+      "ci95_hi": 1506.5736082824528,
+      "ci95_halfwidth_pct": 0.424938348639727,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 2119.0567524322305,
+      "sd": 39.644498468134195,
+      "min": 2056.2208556002524,
+      "max": 2178.793247401606,
+      "ci95_lo": 2104.253253415532,
+      "ci95_hi": 2133.860251448929,
+      "ci95_halfwidth_pct": 0.6985890774141421,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0021333179048572976,
+      "sd": 2.4282162683155754e-05,
+      "min": 0.002098047873005271,
+      "max": 0.0021710561122745275,
+      "ci95_lo": 0.0021242507962976487,
+      "ci95_hi": 0.0021423850134169465,
+      "ci95_halfwidth_pct": 0.42502378754728565,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.0015106170593450466,
+      "sd": 2.826921436902289e-05,
+      "min": 0.0014687029179185629,
+      "max": 0.0015562530606985092,
+      "ci95_lo": 0.0015000611612183232,
+      "ci95_hi": 0.00152117295747177,
+      "ci95_halfwidth_pct": 0.6987805454348629,
+      "n": 30
+     },
+     "bytes": 348138,
+     "size_identical_all_reps": true
+    },
+    "zfp_tol_0.001": {
+     "enc_mbs": {
+      "mean": 272.90832331979095,
+      "sd": 4.5745857986435,
+      "min": 248.74498290996382,
+      "max": 274.32991100038385,
+      "ci95_lo": 271.200144909451,
+      "ci95_hi": 274.6165017301309,
+      "ci95_halfwidth_pct": 0.6259165677179849,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 241.99794682711436,
+      "sd": 1.6064217761727737,
+      "min": 238.79668328618988,
+      "max": 244.35772485295578,
+      "ci95_lo": 241.3980990776696,
+      "ci95_hi": 242.59779457655912,
+      "ci95_halfwidth_pct": 0.24787307384607582,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.011729031288996338,
+      "sd": 0.00021489372738824538,
+      "min": 0.011664787074550986,
+      "max": 0.012864581076428294,
+      "ci95_lo": 0.011648788652438746,
+      "ci95_hi": 0.01180927392555393,
+      "ci95_halfwidth_pct": 0.6841369468668151,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.013223817331405978,
+      "sd": 8.799561343299387e-05,
+      "min": 0.013095554895699024,
+      "max": 0.013400521129369736,
+      "ci95_lo": 0.013190959229342304,
+      "ci95_hi": 0.013256675433469652,
+      "ci95_halfwidth_pct": 0.24847667840689897,
+      "n": 30
+     },
+     "bytes": 993224,
+     "size_identical_all_reps": true
+    }
+   },
+   "ratios": {
+    "numba_bytes_equal_numpy": true,
+    "enc_numba_over_numpy": 2.3615275978893018,
+    "dec_numba_over_numpy": 3.00924121853177,
+    "enc_numba_over_zfp": 5.497079277388895,
+    "dec_numba_over_zfp": 8.756507153121033
+   }
+  },
+  "500x5000": {
+   "mb": 20.0,
+   "shape": [
+    500,
+    5000
+   ],
+   "codecs": {
+    "tracq_fast_p1_z1_eps0.001": {
+     "enc_mbs": {
+      "mean": 603.6177931554938,
+      "sd": 14.902128720880773,
+      "min": 586.3873630281017,
+      "max": 623.6268283894111,
+      "ci95_lo": 598.0532468403578,
+      "ci95_hi": 609.1823394706298,
+      "ci95_halfwidth_pct": 0.921865852569818,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 769.6705410846524,
+      "sd": 5.457679603864178,
+      "min": 759.6349140274208,
+      "max": 777.9859238360654,
+      "ci95_lo": 767.63261002811,
+      "ci95_hi": 771.7084721411949,
+      "ci95_halfwidth_pct": 0.2647796619148838,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.033153067451591293,
+      "sd": 0.0008178715195148181,
+      "min": 0.03207046119496226,
+      "max": 0.034107147017493844,
+      "ci95_lo": 0.032847669207124786,
+      "ci95_hi": 0.0334584656960578,
+      "ci95_halfwidth_pct": 0.9211764338622201,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.02598640848106394,
+      "sd": 0.00018444636640687205,
+      "min": 0.025707405991852283,
+      "max": 0.0263284370303154,
+      "ci95_lo": 0.02591753507594488,
+      "ci95_hi": 0.026055281886183,
+      "ci95_halfwidth_pct": 0.2650362598942693,
+      "n": 30
+     },
+     "bytes": 2046603,
+     "size_identical_all_reps": true
+    },
+    "tracq_fast_p1_z1_eps0.001_numba": {
+     "enc_mbs": {
+      "mean": 1655.4418561920384,
+      "sd": 66.21304533193486,
+      "min": 1584.0783737871427,
+      "max": 1723.7011947045892,
+      "ci95_lo": 1630.7174987316516,
+      "ci95_hi": 1680.166213652425,
+      "ci95_halfwidth_pct": 1.4935201359025325,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 1795.860127964864,
+      "sd": 15.246708457021517,
+      "min": 1760.9909152882503,
+      "max": 1816.3253905531076,
+      "ci95_lo": 1790.1669134616504,
+      "ci95_hi": 1801.5533424680775,
+      "ci95_halfwidth_pct": 0.3170188153609279,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.012100079151180883,
+      "sd": 0.00048398022587958344,
+      "min": 0.01160293910652399,
+      "max": 0.01262563792988658,
+      "ci95_lo": 0.011919357964767875,
+      "ci95_hi": 0.012280800337593892,
+      "ci95_halfwidth_pct": 1.4935537541121844,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.011137503734789788,
+      "sd": 9.49167828342931e-05,
+      "min": 0.011011242866516113,
+      "max": 0.011357242008671165,
+      "ci95_lo": 0.011102061225598127,
+      "ci95_hi": 0.01117294624398145,
+      "ci95_halfwidth_pct": 0.3182266873765486,
+      "n": 30
+     },
+     "bytes": 2046603,
+     "size_identical_all_reps": true
+    },
+    "zfp_tol_0.001": {
+     "enc_mbs": {
+      "mean": 274.9192670102155,
+      "sd": 0.787097006883884,
+      "min": 271.4851076010499,
+      "max": 275.4040176282484,
+      "ci95_lo": 274.6253601576211,
+      "ci95_hi": 275.21317386280987,
+      "ci95_halfwidth_pct": 0.10690660417898379,
+      "n": 30
+     },
+     "dec_mbs": {
+      "mean": 242.2168031213185,
+      "sd": 1.1665741920534567,
+      "min": 240.48842131262805,
+      "max": 244.92570569799074,
+      "ci95_lo": 241.7811971590221,
+      "ci95_hi": 242.65240908361488,
+      "ci95_halfwidth_pct": 0.1798413473726685,
+      "n": 30
+     },
+     "enc_s": {
+      "mean": 0.0727492121513933,
+      "sd": 0.0002103946253185941,
+      "min": 0.07262058183550835,
+      "max": 0.07366886595264077,
+      "ci95_lo": 0.07267064950715842,
+      "ci95_hi": 0.07282777479562817,
+      "ci95_halfwidth_pct": 0.10799105847551023,
+      "n": 30
+     },
+     "dec_s": {
+      "mean": 0.08257250182796269,
+      "sd": 0.0003967627545245107,
+      "min": 0.08165741502307355,
+      "max": 0.08316408703103662,
+      "ci95_lo": 0.0824243481805862,
+      "ci95_hi": 0.08272065547533919,
+      "ci95_halfwidth_pct": 0.17942250034421084,
+      "n": 30
+     },
+     "bytes": 6194248,
+     "size_identical_all_reps": true
+    }
+   },
+   "ratios": {
+    "numba_bytes_equal_numpy": true,
+    "enc_numba_over_numpy": 2.742533230403948,
+    "dec_numba_over_numpy": 2.3332842198092467,
+    "enc_numba_over_zfp": 6.021556343413811,
+    "dec_numba_over_zfp": 7.414267320939647
+   }
+  }
+ },
+ "finished": "Wed Dec  2 14:21:20 2026"
+}

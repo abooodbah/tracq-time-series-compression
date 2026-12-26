@@ -3,7 +3,7 @@
 
 Strong scaling: fixed 50 GB synthetic stream encoded at 1..112 workers.
 Weak scaling: 8 GB per worker at the same worker counts.
-Three repetitions of each point; the JSON stores every run so medians and
+REPS repetitions of each point (env REPS, default 3; REP0 offsets the index); the JSON stores every run so medians and
 spread can be computed downstream. lscpu output is captured for the record.
 
 Usage: python3 scaling_study.py <out_json>
@@ -26,7 +26,8 @@ N_VARS = 16
 WINDOW = 100_000
 BYTES_PER_WINDOW = N_VARS * WINDOW * 8
 COUNTS = [1, 2, 4, 8, 16, 32, 56, 112]
-REPS = 3
+REPS = int(os.environ.get("REPS", "3"))
+REP0 = int(os.environ.get("REP0", "0"))   # first repetition index (to split reps across jobs)
 STRONG_GB = 50.0
 WEAK_GB_PER_WORKER = 8.0
 
@@ -79,7 +80,7 @@ def main():
         with open(out_path, "w") as f:
             json.dump(report, f, indent=1)
 
-    for rep in range(REPS):
+    for rep in range(REP0, REP0 + REPS):
         for w in COUNTS:
             r = run(STRONG_GB, w)
             r["rep"] = rep
