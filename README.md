@@ -1,7 +1,8 @@
 # TRACQ
 
 Code and measured results for my paper "A Novel Approach to Multivariate
-Time Series Analysis Using Adaptive Compression and Quantization".
+Time Series Analysis Using Adaptive Compression and Quantization". The paper is
+under revision at IEEE Transactions on Big Data.
 
 TRACQ (`tracq/lattice.py`) encodes multivariate time series as integer grids:
 a per-variable arcsinh or linear transform, an error-bounded quantization
